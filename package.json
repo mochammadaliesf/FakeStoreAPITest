@@ -1,0 +1,22 @@
+{
+  "name": "fakestoreapitest",
+  "version": "1.0.0",
+  "description": "Automated API Testing Suite for `Fake Store API` using Playwright in TypeScript",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mochammadaliesf/FakeStoreAPITest.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/mochammadaliesf/FakeStoreAPITest/issues"
+  },
+  "homepage": "https://github.com/mochammadaliesf/FakeStoreAPITest#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.54.2",
+    "@types/node": "^24.1.0"
+  }
+}
